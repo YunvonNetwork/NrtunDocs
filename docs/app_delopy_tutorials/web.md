@@ -23,11 +23,11 @@ title: "Web服务穿透"
 
 ## 创建隧道
 
-1. 在浏览器中打开 [NatureTunnel 控制台](https://console.nrtun.com/)，登录后进入 [工作台-创建隧道](https://console.nrtun.com/tunnel/create) 页面。
+1. 在浏览器中打开 [NatureTunnel 控制台](https://console.nrtun.com/)，登录后进入 [隧道列表](https://console.nrtun.com/tunnel/list) 页面，点击 **创建隧道**。
 
 ![创建隧道页面](https://docs-assets.bucket.uciu.cn/images/Web-prac/f8859fad-76fb-498f-a795-ee82b10d5ca7.png)
 
-2. 进入 [工作台-域名白名单](https://console.nrtun.com/domain/whitelist) 页面，将计划作为隧道访问域名的顶级域名加入白名单，并完成域名所有权验证。
+2. 进入 [域名白名单](https://console.nrtun.com/domain/whitelist) 页面，将计划作为隧道访问域名的顶级域名加入白名单，并完成域名所有权验证。
 
 需要注意：应添加顶级域名本身，而非子域名。例如，计划使用 `www.iusi.cn` 作为访问域名，则白名单中应添加 `iusi.cn`。
 

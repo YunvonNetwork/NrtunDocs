@@ -48,7 +48,7 @@ title: "Terraria 联机教程"
 
 ## 内网穿透配置
 
-1. 在浏览器中打开 [NatureTunnel 控制台](https://console.nrtun.com/tunnel/create)。
+1. 在浏览器中打开 [NatureTunnel 控制台隧道列表](https://console.nrtun.com/tunnel/list)，点击 **创建隧道**。
 
 2. 选择一个节点创建隧道（示例中选择"广东联通"节点，您可以根据需求选择其他节点）。
 

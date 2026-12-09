@@ -29,7 +29,7 @@ export default defineConfig({
   },
 
   themeConfig: {
-    logo: 'https://i.uz0.xyz/nrtun/logo.png',
+    logo: { light: '/logo-light.png', dark: '/logo-dark.png' },
     siteTitle: 'NatureTunnel 文档中心',
 
     nav: [

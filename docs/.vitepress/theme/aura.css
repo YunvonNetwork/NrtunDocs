@@ -105,10 +105,15 @@
   --nt-danger-soft: rgba(248, 113, 113, 0.12);
   --nt-danger-border: rgba(248, 113, 113, 0.28);
 
-  --vp-nav-bg-color: rgba(11, 13, 18, 0.82);
+  --vp-nav-bg-color: rgba(11, 13, 18, 0.84);
   --vp-sidebar-bg-color: var(--nt-surface);
   --vp-local-nav-bg-color: rgba(11, 13, 18, 0.88);
+  --vp-c-mute: var(--nt-surface-subtle);
+  --vp-c-default-soft: rgba(255, 255, 255, 0.06);
+  --vp-c-border: var(--nt-border);
   --vp-code-block-bg: #13161f;
+  --vp-code-tab-bg: #1a1e2a;
+  --vp-code-copy-code-bg: #1a1e2a;
   --vp-code-bg: rgba(255, 255, 255, 0.08);
   --vp-code-color: #34d399;
 }
@@ -146,12 +151,6 @@ body {
 
 .VPNavBarTitle .logo {
   border-radius: 6px;
-  transition: filter 0.2s var(--nt-ease);
-}
-
-.dark .VPNavBarTitle .logo,
-.dark .VPHero .image-src {
-  filter: invert(0.92) hue-rotate(180deg);
 }
 
 /* Sidebar — Clean Aura Surface */
@@ -216,8 +215,22 @@ body {
 }
 
 .VPHero .image-bg {
-  opacity: 0.35;
-  filter: blur(56px);
+  background-image: radial-gradient(
+    circle,
+    rgba(16, 185, 129, 0.22) 0%,
+    rgba(16, 185, 129, 0) 70%
+  );
+  opacity: 0.7;
+  filter: blur(48px);
+}
+
+.dark .VPHero .image-bg {
+  background-image: radial-gradient(
+    circle,
+    rgba(52, 211, 153, 0.18) 0%,
+    rgba(52, 211, 153, 0) 70%
+  );
+  opacity: 0.65;
 }
 
 .VPButton.brand {
@@ -253,7 +266,9 @@ body {
 .VPFeature {
   border-radius: var(--nt-radius-lg) !important;
   border: 1px solid var(--nt-border) !important;
-  background: var(--nt-surface) !important;
+  background: var(--nt-card-bg) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   box-shadow: var(--nt-shadow-xs);
   transition:
     border-color 0.22s var(--nt-ease),
@@ -401,6 +416,23 @@ body {
   border-color: var(--nt-accent-border);
   transform: translateY(-1px);
   box-shadow: var(--nt-shadow-sm);
+}
+
+/* Seamless Console Handoff Foreground Fade */
+.VPNav,
+.VPContent,
+.aura-footer {
+  transition:
+    opacity 0.15s var(--nt-ease),
+    transform 0.15s var(--nt-ease);
+}
+
+html.aura-leaving-console .VPNav,
+html.aura-leaving-console .VPContent,
+html.aura-leaving-console .aura-footer {
+  opacity: 0 !important;
+  transform: scale(0.992);
+  pointer-events: none;
 }
 
 /* Respect prefers-reduced-motion */

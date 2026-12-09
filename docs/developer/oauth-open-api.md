@@ -92,7 +92,7 @@ curl -X POST https://api.console.nrtun.com/oauth2/token \
 
 ## 创建 OAuth 应用
 
-登录控制台后，在 OAuth 应用管理页面创建应用。创建后会得到：
+登录控制台后，在 [OAuth 应用管理](https://console.nrtun.com/dashboard/oauth/apps) 页面创建应用。创建后会得到：
 
 - `client_id`
 - `client_secret`

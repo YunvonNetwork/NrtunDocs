@@ -6,7 +6,8 @@ hero:
   text: "官方文档中心"
   tagline: "由云望互联运营的高效内网穿透服务，助您快速打通本地服务、游戏联机与开放平台集成。"
   image:
-    src: https://i.uz0.xyz/nrtun/logo.png
+    light: /logo-light.png
+    dark: /logo-dark.png
     alt: NatureTunnel Logo
   actions:
     - theme: brand

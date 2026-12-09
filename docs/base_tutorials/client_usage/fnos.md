@@ -12,7 +12,7 @@ title: "飞牛fnOS"
 
 1. 一台已安装飞牛 fnOS 的 NAS 设备。
 
-2. 在 NatureTunnel 控制台的 [创建隧道](https://console.nrtun.com/tunnel/create) 页面，根据您的本地服务类型创建所需隧道。
+2. 在 NatureTunnel 控制台的 [隧道列表](https://console.nrtun.com/tunnel/list) 页面，点击 **创建隧道**，根据您的本地服务类型创建所需隧道。
 
 3. 在 NatureTunnel 控制台的 [软件下载](https://console.nrtun.com/release) 页面，下载适用于您系统架构、系统类型为 `飞牛fnOS` 的 `NatureTunnel 飞牛 fnOS 图形化客户端`。完成后您将获得一个后缀为 `.fpk` 的飞牛 fnOS 软件中心离线安装包。
 

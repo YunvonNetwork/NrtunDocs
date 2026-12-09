@@ -32,13 +32,13 @@ title: "Minecraft 联机教程"
 
 4. 点击 **应用更改**。
 
-5. 在浏览器中打开 [创建隧道](https://console.nrtun.com/tunnel/create) 页面，选择一个节点创建隧道。
+5. 在浏览器中打开 [隧道列表](https://console.nrtun.com/tunnel/list) 页面，点击 **创建隧道** 并选择一个节点完成创建。
 
 6. 隧道名称任意，本地端口填写刚刚在游戏中输入的端口，本地主机无需修改，远程端口随机选择一个，高级选项无需修改。
 
 ![创建隧道](https://docs-assets.bucket.uciu.cn/images/Image_467980062836684.png)
 
-7. 进入 [隧道列表](https://console.nrtun.com/tunnel/list)，点击隧道下的齿轮图标，选择 **查看详情**，将服务地址（形如 `xxxxxx.xxx.xxxx:*****`）全部复制并发送给您的好友。
+7. 在 [隧道列表](https://console.nrtun.com/tunnel/list) 中找到该隧道，打开操作菜单查看连接详情，将服务地址（形如 `xxxxxx.xxx.xxxx:*****`）全部复制并发送给您的好友。
 
 ![服务地址](https://docs-assets.bucket.uciu.cn/images/Image_467981047983454.png)
 
@@ -92,7 +92,7 @@ java -Xms<最小内存> -Xmx<最大内存> -jar <文件名> nogui
 
 ## 使服务器能被好友加入
 
-1. 在浏览器中打开 [创建隧道](https://console.nrtun.com/tunnel/create) 页面，选择一个节点创建隧道。
+1. 在浏览器中打开 [隧道列表](https://console.nrtun.com/tunnel/list) 页面，点击 **创建隧道** 并选择一个节点完成创建。
 
 2. 隧道名称任意，本地端口填写 `server.properties` 中 `server-port` 后的数字，本地主机无需修改，远程端口随机选择一个，高级选项一般无需修改。
 
@@ -101,7 +101,7 @@ java -Xms<最小内存> -Xmx<最大内存> -jar <文件名> nogui
 :::note
 如需获取玩家的真实 IP，请在高级选项中开启 Proxy Protocol，具体请参考控制台配置。
 :::
-3. 进入 [隧道列表](https://console.nrtun.com/tunnel/list)，点击您创建的隧道下的齿轮图标，选择 **查看详情**，将服务地址（形如 `xxxxxx.xxx.xxxx:*****`）全部复制并发送给您的好友。
+3. 在 [隧道列表](https://console.nrtun.com/tunnel/list) 中找到您创建的隧道，打开操作菜单查看连接详情，将服务地址（形如 `xxxxxx.xxx.xxxx:*****`）全部复制并发送给您的好友。
 
 ![服务地址](https://docs-assets.bucket.uciu.cn/images/Image_467981047983454.png)
 
@@ -125,7 +125,7 @@ java -Xms<最小内存> -Xmx<最大内存> -jar <文件名> nogui
 
 ![新建文件夹](https://docs-assets.bucket.uciu.cn/images/Image_467975263527727.png)
 
-4. 回到官网 [隧道列表](https://console.nrtun.com/tunnel/list)，点击齿轮图标，选择 **生成客户端配置**，下载 `.toml` 配置文件。
+4. 回到官网 [隧道列表](https://console.nrtun.com/tunnel/list)，打开该隧道的操作菜单，选择 **生成客户端配置**，下载 `.toml` 配置文件。
 
 ![客户端配置](https://docs-assets.bucket.uciu.cn/images/Image_467976204079862.png)
 

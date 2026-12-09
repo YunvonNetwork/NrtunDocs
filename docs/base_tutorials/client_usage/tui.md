@@ -15,7 +15,7 @@ title: "命令行交互式客户端"
 
 2. 在 NatureTunnel 控制台 [软件下载](https://console.nrtun.com/release) 页面，下载适用于您系统架构的 NatureTunnel 命令行交互式启动器。
 
-3. 在 NatureTunnel 控制台 [创建隧道](https://console.nrtun.com/tunnel/create) 页面，根据您的本地服务类型创建所需隧道。
+3. 在 NatureTunnel 控制台 [隧道列表](https://console.nrtun.com/tunnel/list) 页面，点击 **创建隧道**，根据您的本地服务类型创建所需隧道。
 
 ## 启动隧道
 
