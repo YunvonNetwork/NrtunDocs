@@ -2,11 +2,10 @@
 /node_modules
 
 # Production
-/build
+/docs/.vitepress/dist
 
 # Generated files
-.docusaurus
-.cache-loader
+/docs/.vitepress/cache
 
 # Misc
 .DS_Store

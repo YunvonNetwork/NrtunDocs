@@ -60,10 +60,9 @@ key_path = "/path/to/your/key" #仅当隧道类型为HTTPS时需要手动填写
 ./nrtun_cli_linux_amd64 -config ./config.toml
 ```
 
-::::note
+:::note
 以上方式在前台运行，关闭终端或断开 SSH 后客户端将停止。如需长期运行，请参考下文配置开机自启与后台运行。
-::::
-
+:::
 ### 配置开机自启与后台运行
 
 Linux 下可使用 `systemd`、`OpenRC` 或 `Supervisor` 三种方式管理客户端。请根据您的系统选择其中一种即可。
@@ -91,10 +90,9 @@ LimitNOFILE=1048576
 WantedBy=multi-user.target
 ```
 
-::::note
+:::note
 请将 `WorkingDirectory` 和 `ExecStart` 中的路径替换为您实际的工作目录与客户端路径。
-::::
-
+:::
 2. （可选）如需限制日志大小，编辑 `/etc/systemd/journald.conf`，加入以下内容：
 
 ```ini
@@ -150,10 +148,9 @@ output_log="/var/log/nrtun.log"
 error_log="/var/log/nrtun.log"
 ```
 
-::::note
+:::note
 请将 `command`、`command_args` 和 `directory` 中的路径替换为您实际的文件路径。
-::::
-
+:::
 2. 赋予执行权限：
 
 ```bash
@@ -206,10 +203,9 @@ stdout_logfile_maxbytes=128MB
 stdout_logfile_backups=7
 ```
 
-::::tip
+:::tip
 如果您不希望开机自启，可以将 `autostart` 的值改为 `false`，之后手动启动服务即可。
-::::
-
+:::
 3. 重新加载配置并启动：
 
 ```bash

@@ -15,10 +15,9 @@ sidebar_position: 2
 
 在 NatureTunnel 控制台 [软件下载](https://console.nrtun.com/release) 页面，下载适合您操作系统架构的最新版 NrtunLauncher 图形化客户端安装程序（例如 `NatureTunnel.Launcher Setup 1.3.0.exe`），并运行安装。
 
-::::warning
+:::warning
 由于程序涉及流量转发，可能会被部分杀毒软件误报为病毒，请将客户端添加至信任区，防止进程被杀。
-::::
-
+:::
 ### 启动客户端
 
 - 安装完成后，启动 NrtunLauncher 图形化客户端。
@@ -37,10 +36,9 @@ sidebar_position: 2
 
 - 如图所示，点击 **启动隧道**：
 
-::::tip
+:::tip
 如果一切顺利，您可以在控制台查看到隧道已启动并成功访问您的服务。
-::::
-
+:::
 ### 查看日志
 
 - 在上方导航栏点击 **日志**，您将看到形如下图的界面：

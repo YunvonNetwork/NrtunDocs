@@ -18,10 +18,9 @@ title: "Docker"
 docker pull unifyz/nrtun-client
 ```
 
-::::warning
+:::warning
 如果您身处大陆网络环境，Docker Hub 访问可能较慢，建议配置镜像加速器后执行上述拉取命令。
-::::
-
+:::
 - 在控制台 [隧道列表（隧道管理）](https://console.nrtun.com/tunnel/list) 页面，选择您创建的隧道，鼠标点击右侧操作下拉框，点击生成客户端配置，将配置内容复制到剪贴板，并在您的工作目录下创建config.toml，将配置写入此文件。
 
 - 您获得的客户端配置应形如下面的格式。

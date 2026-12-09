@@ -1,0 +1,416 @@
+/* ==========================================================================
+   NatureTunnel Docs · Aura Design System
+   Aligned with NatureTunnel Console (NrtunFrontend) Aura aesthetic
+   ========================================================================== */
+
+:root {
+  --nt-canvas: #f5f7fb;
+  --nt-surface: #ffffff;
+  --nt-card-bg: rgba(255, 255, 255, 0.92);
+  --nt-surface-subtle: #f8fafc;
+  --nt-surface-hover: rgba(15, 23, 42, 0.05);
+  --nt-border: rgba(15, 23, 42, 0.08);
+  --nt-border-strong: rgba(15, 23, 42, 0.14);
+  --nt-text: #0f172a;
+  --nt-text-secondary: #475569;
+  --nt-text-tertiary: #64748b;
+  --nt-text-muted: #94a3b8;
+  --nt-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --nt-shadow-sm: 0 6px 20px rgba(15, 23, 42, 0.06);
+  --nt-radius-sm: 8px;
+  --nt-radius-control: 10px;
+  --nt-radius-md: 12px;
+  --nt-radius-lg: 16px;
+
+  --nt-accent: #10b981;
+  --nt-accent-hover: #059669;
+  --nt-accent-pressed: #047857;
+  --nt-accent-soft: rgba(16, 185, 129, 0.12);
+  --nt-accent-border: rgba(16, 185, 129, 0.3);
+
+  --nt-info: #2563eb;
+  --nt-info-soft: rgba(37, 99, 235, 0.08);
+  --nt-info-border: rgba(37, 99, 235, 0.22);
+
+  --nt-warning: #d97706;
+  --nt-warning-soft: rgba(245, 158, 11, 0.11);
+  --nt-warning-border: rgba(245, 158, 11, 0.28);
+
+  --nt-danger: #dc2626;
+  --nt-danger-soft: rgba(239, 68, 68, 0.09);
+  --nt-danger-border: rgba(239, 68, 68, 0.24);
+
+  --nt-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* VitePress Theme Tokens */
+  --vp-c-bg: var(--nt-canvas);
+  --vp-c-bg-alt: var(--nt-surface);
+  --vp-c-bg-elv: var(--nt-surface);
+  --vp-c-bg-soft: var(--nt-surface-subtle);
+
+  --vp-c-text-1: var(--nt-text);
+  --vp-c-text-2: var(--nt-text-secondary);
+  --vp-c-text-3: var(--nt-text-tertiary);
+
+  --vp-c-divider: var(--nt-border);
+  --vp-c-gutter: var(--nt-border);
+
+  --vp-c-brand-1: var(--nt-accent);
+  --vp-c-brand-2: var(--nt-accent-hover);
+  --vp-c-brand-3: var(--nt-accent-pressed);
+  --vp-c-brand-soft: var(--nt-accent-soft);
+
+  --vp-nav-bg-color: rgba(245, 247, 251, 0.82);
+  --vp-sidebar-bg-color: var(--nt-surface);
+  --vp-local-nav-bg-color: rgba(245, 247, 251, 0.88);
+  --vp-code-block-bg: #f1f5f9;
+  --vp-code-bg: rgba(15, 23, 42, 0.055);
+  --vp-code-color: #047857;
+
+  --vp-font-family-mono:
+    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    monospace;
+}
+
+.dark {
+  --nt-canvas: #0b0d12;
+  --nt-surface: #13161f;
+  --nt-card-bg: rgba(19, 22, 31, 0.92);
+  --nt-surface-subtle: #1a1e2a;
+  --nt-surface-hover: rgba(255, 255, 255, 0.07);
+  --nt-border: rgba(255, 255, 255, 0.08);
+  --nt-border-strong: rgba(255, 255, 255, 0.15);
+  --nt-text: #f1f5f9;
+  --nt-text-secondary: #cbd5e1;
+  --nt-text-tertiary: #94a3b8;
+  --nt-text-muted: #64748b;
+  --nt-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --nt-shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.36);
+
+  --nt-accent: #34d399;
+  --nt-accent-hover: #10b981;
+  --nt-accent-pressed: #059669;
+  --nt-accent-soft: rgba(52, 211, 153, 0.14);
+  --nt-accent-border: rgba(52, 211, 153, 0.32);
+
+  --nt-info: #60a5fa;
+  --nt-info-soft: rgba(96, 165, 250, 0.12);
+  --nt-info-border: rgba(96, 165, 250, 0.28);
+
+  --nt-warning: #fbbf24;
+  --nt-warning-soft: rgba(251, 191, 36, 0.12);
+  --nt-warning-border: rgba(251, 191, 36, 0.28);
+
+  --nt-danger: #f87171;
+  --nt-danger-soft: rgba(248, 113, 113, 0.12);
+  --nt-danger-border: rgba(248, 113, 113, 0.28);
+
+  --vp-nav-bg-color: rgba(11, 13, 18, 0.82);
+  --vp-sidebar-bg-color: var(--nt-surface);
+  --vp-local-nav-bg-color: rgba(11, 13, 18, 0.88);
+  --vp-code-block-bg: #13161f;
+  --vp-code-bg: rgba(255, 255, 255, 0.08);
+  --vp-code-color: #34d399;
+}
+
+/* Global typography & smoothing */
+html,
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--nt-border-strong);
+  border-radius: 999px;
+}
+
+/* Top Navbar — Frosted Aura Glass */
+.VPNavBar {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--nt-border);
+}
+
+.VPNavBar.has-sidebar .content-body {
+  background: transparent !important;
+}
+
+.VPNavBarTitle .logo {
+  border-radius: 6px;
+  transition: filter 0.2s var(--nt-ease);
+}
+
+.dark .VPNavBarTitle .logo,
+.dark .VPHero .image-src {
+  filter: invert(0.92) hue-rotate(180deg);
+}
+
+/* Sidebar — Clean Aura Surface */
+.VPSidebar {
+  border-right: 1px solid var(--nt-border);
+}
+
+.VPSidebarItem .item {
+  border-radius: var(--nt-radius-control);
+  padding: 2px 12px;
+  margin: 2px 0;
+  transition:
+    background-color 0.2s var(--nt-ease),
+    color 0.2s var(--nt-ease);
+}
+
+.VPSidebarItem.level-0 > .item {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.VPSidebarItem.is-link > .item:hover {
+  background: var(--nt-surface-hover);
+}
+
+.VPSidebarItem .item .text {
+  padding: 5px 0;
+  line-height: 1.5;
+}
+
+.VPSidebarItem .indicator {
+  display: none;
+}
+
+.VPSidebarItem.is-active > .item {
+  background: var(--nt-accent-soft);
+}
+
+.VPSidebarItem.is-active > .item:hover {
+  background: var(--nt-accent-soft);
+}
+
+.VPSidebarItem.is-active > .item > .link > .text {
+  color: var(--nt-accent);
+  font-weight: 600;
+}
+
+/* Home Hero & Feature Cards — Aura Clean Style */
+.VPHome {
+  position: relative;
+  z-index: 1;
+}
+
+.VPHero .name {
+  color: var(--nt-accent);
+  -webkit-text-fill-color: var(--nt-accent);
+  background: none;
+}
+
+.VPHero .text {
+  letter-spacing: -0.025em;
+}
+
+.VPHero .image-bg {
+  opacity: 0.35;
+  filter: blur(56px);
+}
+
+.VPButton.brand {
+  border-radius: var(--nt-radius-control);
+  font-weight: 600;
+  box-shadow: var(--nt-shadow-xs);
+  transition:
+    background-color 0.2s var(--nt-ease),
+    transform 0.2s var(--nt-ease),
+    box-shadow 0.2s var(--nt-ease);
+}
+
+.VPButton.brand:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--nt-shadow-sm);
+}
+
+.VPButton.alt {
+  border-radius: var(--nt-radius-control);
+  background: var(--nt-surface);
+  border-color: var(--nt-border-strong);
+  transition:
+    border-color 0.2s var(--nt-ease),
+    background-color 0.2s var(--nt-ease),
+    transform 0.2s var(--nt-ease);
+}
+
+.VPButton.alt:hover {
+  border-color: var(--nt-accent-border);
+  transform: translateY(-1px);
+}
+
+.VPFeature {
+  border-radius: var(--nt-radius-lg) !important;
+  border: 1px solid var(--nt-border) !important;
+  background: var(--nt-surface) !important;
+  box-shadow: var(--nt-shadow-xs);
+  transition:
+    border-color 0.22s var(--nt-ease),
+    transform 0.22s var(--nt-ease),
+    box-shadow 0.22s var(--nt-ease) !important;
+}
+
+.VPFeature:hover {
+  border-color: var(--nt-accent-border) !important;
+  transform: translateY(-2px);
+  box-shadow: var(--nt-shadow-sm);
+}
+
+/* Search Button */
+.DocSearch-Button {
+  border-radius: var(--nt-radius-control) !important;
+  border: 1px solid var(--nt-border) !important;
+  background: var(--nt-surface) !important;
+  box-shadow: var(--nt-shadow-xs);
+  transition:
+    border-color 0.2s var(--nt-ease),
+    box-shadow 0.2s var(--nt-ease) !important;
+}
+
+.DocSearch-Button:hover {
+  border-color: var(--nt-accent-border) !important;
+}
+
+/* Document Content Polish */
+.vp-doc h1 {
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.vp-doc h2 {
+  letter-spacing: -0.015em;
+  border-top: 1px solid var(--nt-border);
+}
+
+.vp-doc a {
+  text-underline-offset: 3px;
+  transition: color 0.18s var(--nt-ease);
+}
+
+/* Code blocks & inline code */
+.vp-doc div[class*='language-'] {
+  border-radius: var(--nt-radius-md);
+  border: 1px solid var(--nt-border);
+  box-shadow: var(--nt-shadow-xs);
+}
+
+.vp-doc :not(pre) > code {
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Images */
+.vp-doc img {
+  border-radius: var(--nt-radius-md);
+  border: 1px solid var(--nt-border);
+  box-shadow: var(--nt-shadow-xs);
+}
+
+/* Tables */
+.vp-doc table {
+  border-radius: var(--nt-radius-md);
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--nt-border);
+}
+
+.vp-doc th {
+  background: var(--nt-surface-subtle);
+  font-weight: 600;
+}
+
+.vp-doc th,
+.vp-doc td {
+  border-color: var(--nt-border);
+}
+
+/* Custom Containers (Admonitions: note, info, tip, warning, danger) */
+.vp-doc .custom-block {
+  border-radius: var(--nt-radius-md);
+  border-width: 1px;
+  border-style: solid;
+  padding: 14px 18px;
+  box-shadow: var(--nt-shadow-xs);
+  transition: border-color 0.2s var(--nt-ease);
+}
+
+.vp-doc .custom-block.note,
+.vp-doc .custom-block.info {
+  background-color: var(--nt-info-soft);
+  border-color: var(--nt-info-border);
+}
+
+.vp-doc .custom-block.note .custom-block-title,
+.vp-doc .custom-block.info .custom-block-title {
+  color: var(--nt-info);
+}
+
+.vp-doc .custom-block.tip {
+  background-color: var(--nt-accent-soft);
+  border-color: var(--nt-accent-border);
+}
+
+.vp-doc .custom-block.tip .custom-block-title {
+  color: var(--nt-accent);
+}
+
+.vp-doc .custom-block.warning {
+  background-color: var(--nt-warning-soft);
+  border-color: var(--nt-warning-border);
+}
+
+.vp-doc .custom-block.warning .custom-block-title {
+  color: var(--nt-warning);
+}
+
+.vp-doc .custom-block.danger {
+  background-color: var(--nt-danger-soft);
+  border-color: var(--nt-danger-border);
+}
+
+.vp-doc .custom-block.danger .custom-block-title {
+  color: var(--nt-danger);
+}
+
+/* Prev / Next Doc Footer Cards */
+.VPDocFooter .pager-link {
+  border-radius: var(--nt-radius-md);
+  border-color: var(--nt-border);
+  background: var(--nt-surface);
+  box-shadow: var(--nt-shadow-xs);
+  transition:
+    border-color 0.22s var(--nt-ease),
+    transform 0.22s var(--nt-ease),
+    box-shadow 0.22s var(--nt-ease);
+}
+
+.VPDocFooter .pager-link:hover {
+  border-color: var(--nt-accent-border);
+  transform: translateY(-1px);
+  box-shadow: var(--nt-shadow-sm);
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

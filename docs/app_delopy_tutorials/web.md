@@ -4,10 +4,9 @@ title: "Web服务穿透"
 
 # NatureTunnel Web 服务穿透实践文档
 
-::::warning
+:::warning
 出于合规性要求，TCP 协议隧道不允许用于穿透 HTTP/HTTPS 协议的服务。如需穿透 HTTP/HTTPS 服务，请使用 HTTP 或 HTTPS 协议隧道。
-::::
-
+:::
 ## 介绍
 
 - 本文档将逐步介绍如何使用 NatureTunnel 将本地 HTTP/HTTPS 服务穿透至公网。
@@ -32,10 +31,9 @@ title: "Web服务穿透"
 
 需要注意：应添加顶级域名本身，而非子域名。例如，计划使用 `www.iusi.cn` 作为访问域名，则白名单中应添加 `iusi.cn`。
 
-::::warning
+:::warning
 根据《非经营性互联网信息服务备案管理办法》第五条规定：“在中华人民共和国境内提供非经营性互联网信息服务，应当依法履行备案手续。未经备案，不得在中华人民共和国境内从事非经营性互联网信息服务。”因此，使用中国大陆节点提供 HTTP/HTTPS 服务时，需要使用已取得 ICP 备案的域名。
-::::
-
+:::
 ![域名白名单页面](https://docs-assets.bucket.uciu.cn/images/Web-prac/f26ad224-53d1-447a-bb52-0064e3850e65.png)
 
 3. 选择支持 HTTP/HTTPS 的节点（优先选择距离较近的中国大陆多线或同运营商节点），并按照以下说明填写创建表单：
@@ -60,10 +58,9 @@ title: "Web服务穿透"
 
 ![解析记录添加完成](https://docs-assets.bucket.uciu.cn/images/Web-prac/84efb927-7801-4392-b1c2-3cc2e85f00a7.png)
 
-::::note
+:::note
 DNS 解析在全球范围内生效通常需要 5 分钟至 24 小时，请耐心等待。
-::::
-
+:::
 ## 启动隧道
 
 1. 安装并打开任意版本的 NatureTunnel 启动器（此处以 fnOS 图形化客户端为例）。

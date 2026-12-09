@@ -66,10 +66,9 @@ title: "Minecraft 联机教程"
 java -Xms<最小内存> -Xmx<最大内存> -jar <文件名> nogui
 ```
 
-::::note
+:::note
 `Xms` 后填写最小分配内存，`Xmx` 后填写最大分配内存，格式为 `*G`；实际输入时无需保留括号。
-::::
-
+:::
 ![配置启动文件](https://docs-assets.bucket.uciu.cn/images/Image_467985239208765.png)
 
 4. 双击启动该 `.bat` 文件。
@@ -99,10 +98,9 @@ java -Xms<最小内存> -Xmx<最大内存> -jar <文件名> nogui
 
 ![创建隧道](https://docs-assets.bucket.uciu.cn/images/Image_467980062836684.png)
 
-::::note
+:::note
 如需获取玩家的真实 IP，请在高级选项中开启 Proxy Protocol，具体请参考控制台配置。
-::::
-
+:::
 3. 进入 [隧道列表](https://console.nrtun.com/tunnel/list)，点击您创建的隧道下的齿轮图标，选择 **查看详情**，将服务地址（形如 `xxxxxx.xxx.xxxx:*****`）全部复制并发送给您的好友。
 
 ![服务地址](https://docs-assets.bucket.uciu.cn/images/Image_467981047983454.png)
@@ -149,10 +147,9 @@ java -Xms<最小内存> -Xmx<最大内存> -jar <文件名> nogui
 /k cd /d "[exe所在目录(不含exe)]" && "[exe]"
 ```
 
-::::warning
+:::warning
 引号必须保留。
-::::
-
+:::
 4. 完成后即可实现开机自启。
 
 ## 遇到问题如何求助

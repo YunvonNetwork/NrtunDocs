@@ -12,10 +12,9 @@ title: "Terraria 联机教程"
 
 ## 一般联机（服主部分）
 
-::::note
+:::note
 您可以先完成 [内网穿透配置](#内网穿透配置)，再来进行本部分操作。
-::::
-
+:::
 1. 在 Steam 中打开 Terraria，点击 **多人模式**。
 
 ![打开多人模式](https://docs-assets.bucket.uciu.cn/images/terraria-images/23.png)
@@ -34,10 +33,9 @@ title: "Terraria 联机教程"
 
 5. 点击 **开始**。
 
-::::note
+:::note
 通过 Steam 联机不会提升内网穿透速度，是否开启请按需选择，本教程默认开启。
-::::
-
+:::
 ![点击开始](https://docs-assets.bucket.uciu.cn/images/terraria-images/3.png)
 
 6. 点击 **接受**（此处默认没有密码）。
@@ -187,10 +185,9 @@ title: "Terraria 联机教程"
 
 6. 输入要联机世界对应的数字并按回车（示例中选择 `3`）。
 
-::::note
+:::note
 如需使用新世界，推荐在游戏中创建，并将世界文件放置到 `C:\Users\<用户名>\Documents\My Games\Terraria\Worlds` 文件夹下。
-::::
-
+:::
 ![选择世界](https://docs-assets.bucket.uciu.cn/images/terraria-images/34.png)
 
 7. 输入联机人数并按回车（包含您自己，默认 16，最多 256）。
@@ -207,10 +204,9 @@ title: "Terraria 联机教程"
 
 10. 出现如图所示的成功提示，即表示服务器已成功创建，可以被内网穿透监听。
 
-::::warning
+:::warning
 游玩期间请勿关闭服务器窗口；游玩结束后，输入 `exit` 并按回车以关闭服务器。
-::::
-
+:::
 ![服务器启动成功](https://docs-assets.bucket.uciu.cn/images/terraria-images/38.png)
 
 ## 遇到问题如何求助

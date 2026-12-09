@@ -2,7 +2,7 @@
 
 > 本文件是 **NatureTunnel 文档仓库（NrtunDocs）的文档编写规范**，所有参与编写、修改文档的智能体（AI Agent）都必须遵守本规范。
 >
-> 本文件存放于仓库根目录，**不会被 Docusaurus 编译**，不参与文档站构建，仅作为编写文档时的参照标准。请勿将其移入 `docs/` 或 `terms/` 目录。
+> 本文件存放于仓库根目录，**不会被 VitePress 编译**，不参与文档站构建，仅作为编写文档时的参照标准。请勿将其移入 `docs/` 或 `terms/` 目录。
 
 ---
 
@@ -12,8 +12,10 @@
 
 ```
 NrtunDocs/
-├── docs/                          # 文档正文（仅此目录会被编译为文档站）
-│   ├── intro.mdx                  # 首页（特殊：slug: /）
+├── docs/                          # 文档正文与 VitePress 配置
+│   ├── .vitepress/                # VitePress 站点配置与 Aura 主题
+│   ├── public/                    # 静态托管文件（如 .nojekyll）
+│   ├── index.md                   # 首页
 │   ├── app_delopy_tutorials/      # 部署教程
 │   ├── base_tutorials/            # 基础教程
 │   │   └── client_usage/          # 客户端使用
@@ -26,9 +28,9 @@ NrtunDocs/
 
 ### 1.2 文件命名
 
-- 文档一律使用 `.mdx` 扩展名。
-- 文件名使用小写英文单词，用下划线 `_` 分隔（如 `large_traffic_define.mdx`、`linux_cli.mdx`）。
-- 子目录可创建 `_category_.json` 控制分类显示与排序。
+- 文档一律使用 `.md` 扩展名。
+- 文件名使用小写英文单词，用下划线 `_` 分隔（如 `large_traffic_define.md`、`linux_cli.md`）。
+- 侧边栏分组与排序在 `docs/.vitepress/config.mts` 的 `themeConfig.sidebar` 中统一维护。
 
 ### 1.3 `_category_.json` 格式
 
@@ -57,8 +59,7 @@ sidebar_position: 1  # 可选，控制侧边栏排序
 规则：
 
 - `title` **必须存在**，且用双引号包裹。
-- `sidebar_position` 可选，仅在同一目录需要强制排序时使用。
-- `slug` 仅首页 `intro.mdx` 使用（`slug: /`），其他文档一般不使用。
+- 首页为 `docs/index.md`，其他文档一般不使用 `slug`。
 
 ## 三、标题规范
 
@@ -151,14 +152,14 @@ title: "XXXX 联机教程"
 
 ### 5.1 Admonition 提示框
 
-- 统一使用 **4 个冒号** `::::`（项目标准，勿使用 Docusaurus 默认的 3 冒号）。
+- 统一使用 **3 个冒号** `:::`（VitePress 标准容器语法）。
 - 支持类型：`note`、`tip`、`info`、`warning`、`danger`。
 - 示例：
 
-```mdx
-::::note
+```md
+:::note
 提示内容
-::::
+:::
 ```
 
 - 提示框前后必须空一行。
@@ -238,7 +239,7 @@ title: "XXXX 联机教程"
 2. **参考同类**：新建文档前，先参考同分类下现有文档的开头与结尾。
 3. **遵守模板**：严格按照本规范的结构、admonition、图片、结尾模板书写。
 4. **图片外链**：涉及图片一律用外链，先上传对象存储；不得在仓库内创建图片目录。
-5. **验证构建**：修改完成后执行 `yarn build` 确认无错误（项目设置了 `onBrokenLinks: "throw"`，链接断裂会直接导致构建失败）。
+5. **验证构建**：修改完成后执行 `pnpm run build` 确认无错误（VitePress 会自动检查死链与模板编译错误）。
 6. **不擅自改动**：不要修改 `AGENTS.md` 本文件，除非用户明确要求。
 
 ## 十、特殊情况
