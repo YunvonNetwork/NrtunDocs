@@ -63,7 +63,7 @@ function initParticles() {
     const baseSpeed = 0.38
     const angle = Math.random() * Math.PI * 2
     const speed = baseSpeed * (0.55 + Math.random() * 0.9)
-    const baseRadius = 2.4 + Math.random() * 1.6
+    const baseRadius = 2.2 + Math.random() * 1.4
     list.push({
       x,
       y,
@@ -71,7 +71,7 @@ function initParticles() {
       vy: Math.sin(angle) * speed,
       radius: baseRadius,
       baseRadius,
-      alpha: 0.36 + Math.random() * 0.22,
+      alpha: 0.32 + Math.random() * 0.18,
       isAccent: i % 2 === 0,
       seed: Math.random() * Math.PI * 2,
     })
@@ -153,7 +153,7 @@ function drawFrame(dt: number) {
   }
 
   const linkDistSq = LINK_DIST * LINK_DIST
-  ctx.lineWidth = 1.05
+  ctx.lineWidth = 0.9
   for (let i = 0; i < particles.length; i++) {
     const a = particles[i]
     for (let j = i + 1; j < particles.length; j++) {
@@ -165,7 +165,7 @@ function drawFrame(dt: number) {
         const dist = Math.sqrt(distSq)
         const ratio = 1 - dist / LINK_DIST
         const bothAccent = a.isAccent && b.isAccent
-        const lineAlpha = ratio * (bothAccent ? 0.3 : 0.2)
+        const lineAlpha = ratio * (bothAccent ? 0.24 : 0.16)
         ctx.strokeStyle = `rgba(${bothAccent ? accentRgb : mutedRgb}, ${lineAlpha.toFixed(3)})`
         ctx.beginPath()
         ctx.moveTo(a.x, a.y)
